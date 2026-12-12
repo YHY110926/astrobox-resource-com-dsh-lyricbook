@@ -1,0 +1,38 @@
+{
+  "item": {
+    "id": "com.dsh.lyricbook",
+    "restype": "quick_app",
+    "name": "自制歌词本",
+    "description": "作者自己制作的腕上歌词本\n默认资源是作者自己喜欢的歌\n可以通过插件来导入歌词\n长按删除歌词\n其他设备不知道能不能用\n因为作者只有10P",
+    "preview": [
+      "media/ui-mockup.png",
+      "media/preview.png",
+      "media/logo.png"
+    ],
+    "icon": "media/logo.png",
+    "cover": "media/preview-3x2.png",
+    "author": [
+      {
+        "name": "best",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电链接",
+      "url": "https://afdian.com/a/meihualu110926",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.5.2",
+      "file_name": "downloads/歌词本-1.5.2-删除修复.rpk",
+      "versionCode": 12
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
